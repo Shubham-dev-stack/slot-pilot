@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: oklch(0.985 0.002 90);
+  --bg-surface: oklch(1 0 0);
+  --bg-subtle: oklch(0.965 0.003 90);
+  --ink-primary: oklch(0.17 0.01 260);
+  --ink-secondary: oklch(0.45 0.01 260);
+  --ink-muted: oklch(0.58 0.01 260);
+  --border-subtle: oklch(0.9 0.004 260);
+  --border-strong: oklch(0.78 0.006 260);
+  --brand-solid: oklch(0.19 0.01 260);
+  --brand-ink: oklch(0.99 0 0);
+  --status-open-bg: oklch(0.95 0.03 155);
+  --status-open-ink: oklch(0.36 0.11 155);
+  --status-warn-bg: oklch(0.96 0.04 75);
+  --status-warn-ink: oklch(0.45 0.12 65);
+  --status-block-bg: oklch(0.95 0.03 22);
+  --status-block-ink: oklch(0.46 0.15 22);
+  --status-hold-bg: oklch(0.95 0.03 230);
+  --status-hold-ink: oklch(0.4 0.12 230);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: clip;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-solid);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
