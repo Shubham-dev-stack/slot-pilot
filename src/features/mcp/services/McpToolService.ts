@@ -110,7 +110,7 @@ export const JsonRpcRequestSchema = z.object({
   params: z
     .object({
       name: z.string().optional(),
-      arguments: z.record(z.unknown()).optional(),
+      arguments: z.record(z.string(), z.unknown()).optional(),
     })
     .optional(),
 });
